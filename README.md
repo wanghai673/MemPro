@@ -150,6 +150,4 @@ We appreciate your citations if you find our paper relevant and useful to your r
 
 ## 💬 Contact
 
-Feel free to connect on WeChat to share ideas and learn together!
-
-<img src="figs/wechat.jpg" alt="WeChat QR code" width="240">
+For questions or ideas about MemPro, email Qingshan Liu at [51285901015@stu.ecnu.edu.cn](mailto:51285901015@stu.ecnu.edu.cn).
